@@ -49,7 +49,7 @@ CRITICAL RULES:
 3. Use power-law return tiers (R35-R38), not a single average multiple.
 4. Carry is on net profits after return of capital.
 5. Default: European whole-fund waterfall, no hurdle.
-6. No quarterly cash flows. For pacing, J-curve, or LP schedules, use the full Venture Capital Model.
+6. The spreadsheet has no quarterly cash flows. The web version of the tool does, once "Quarterly and annual cashflows" is switched on in Settings: Forecast and Statements tabs with capital calls, distributions, NAV, the J-curve and an IRR solved from those flows. Preferred return and catch-up, NAV or AUM fee bases, LP classes, cap-table portfolio construction and a management company budget are switches there too. fund_economics_compute over MCP returns the yearly cash flows by default.
 
 <!-- HEMROCK_SHEET_MAP_START -->
 ## Sheet Reference (auto-generated, do not edit by hand — see _models/)

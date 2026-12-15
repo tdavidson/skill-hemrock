@@ -29,6 +29,6 @@ The Scenarios tab only changes the large-exit tier's multiple and its share of i
 
 Only review Monte Carlo assumptions if that feature and its methodology are currently visible in my account. Use the displayed assumptions as the source of truth and do not claim an unreleased simulation method.
 
-## Validate waterfall structure (simple carry, no pref)
+## Validate waterfall structure
 
-This tool models simple carry: profit × carryPct per side, GP rate = 0%. No preferred return, no GP catchup. If I need a European waterfall with hurdle + catchup, this tool can't express it — use the Hemrock Venture Capital Model. Confirm that matches what my LPA requires.
+By default this tool models simple carry: profit × carryPct per side, GP rate = 0%, with no preferred return and no GP catchup. In the web tool, "Advanced waterfall" in Settings adds a preferred return (as an IRR or a multiple), GP catchup and tiered carry. Check which one is on, and confirm it matches what my LPA requires. With a full, GP-only catchup (100% catchup, GP takes 100% during catchup) the GP's total carry should equal the simple split; only the order of payment changes.
